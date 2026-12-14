@@ -21,11 +21,11 @@ export const CH = [
 ];
 
 export const HERO_BAGS = [
-  { c: '#d7261e', src: 'hero-01-bag.png' },
-  { c: '#f2b705', src: 'hero-02-soil.png' },
-  { c: '#1f8a4c', src: 'hero-03-slice.png' },
-  { c: '#d7261e', src: 'hero-04-season.png' },
-  { c: '#6b2fa0', src: 'hero-05-crunch.png' },
+  { c: '#d7261e', bg: '#c8102e', src: 'hero-01-bag.png' },
+  { c: '#f2b705', bg: '#d99100', src: 'hero-02-soil.png' },
+  { c: '#1f8a4c', bg: '#1d7f3f', src: 'hero-03-slice.png' },
+  { c: '#d7261e', bg: '#c8102e', src: 'hero-04-season.png' },
+  { c: '#6b2fa0', bg: '#5e2491', src: 'hero-05-crunch.png' },
 ];
 
 export const CRUMBS = [

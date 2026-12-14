@@ -313,10 +313,12 @@ function initKrunch() {
         $('#hce').textContent = `Chapter ${pad(i + 1)} — ${c[0]}`; $('#hct').innerHTML = c[1]; $('#hcp').textContent = c[2];
         $('#hcn').textContent = $('#hpn').textContent = $('#hbn').textContent = pad(i + 1);
         $('#bignum').textContent = pad(i + 1); $('#hpf').style.width = (i + 1) * 20 + '%';
+        $('#hero').style.setProperty('--hc', HERO_BAGS[i].bg);
       };
       if (reduce || instant) { swap(); hb.forEach((b, k) => (b.style.opacity = k === i ? 1 : 0)); return; }
       gsap.to('.hc-a', { y: -24, opacity: 0, duration: 0.22, stagger: 0.03, onComplete: () => { swap(); gsap.fromTo('.hc-a', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.06, ease: 'power3.out' }); } });
       gsap.fromTo('#bignum', { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.6 });
+      $('#hero').style.setProperty('--hc', HERO_BAGS[i].bg);
       const dir = i > prev ? 1 : -1;
       gsap.to(hb[prev], { y: -140 * dir, rotation: -25 * dir, scale: 0.75, opacity: 0, duration: 0.6, ease: 'power2.in' });
       gsap.fromTo(hb[i], { y: 160 * dir, rotation: 25 * dir, scale: 0.75, opacity: 0 }, { y: 0, rotation: -6, scale: 1, opacity: 1, duration: 0.9, delay: 0.15, ease: 'back.out(1.5)' });
